@@ -1,0 +1,6 @@
+.streamlit/secrets.toml 
+.venv/
+venv/
+__pyache__/
+*.py[cod]
+agendamentos_academia.csv
